@@ -471,7 +471,11 @@ main > section:last-child {
   border-style: dashed;
   border-color: var(--accent-warm);
 }
-.log-entry--wip .log-entry__date {
+.log-entry--wip .log-group--first {
+  margin-top: 0;
+}
+
+.log-entry__date {
   color: var(--accent-warm);
 }
 
