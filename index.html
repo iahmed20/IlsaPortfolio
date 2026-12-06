@@ -17,7 +17,7 @@
     if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.dataset.theme = savedTheme;
   } catch (e) {}
 </script>
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 
@@ -48,11 +48,12 @@
   <section id="top" class="hero">
     <p class="hero__status">
       <span class="hero__dot" aria-hidden="true"></span>
-      on main, just made <a href="#work">FigureDraw</a>
+      on main, <a href="#contact">open to work</a>
     </p>
     <h1 class="hero__headline">Hello.</h1>
     <p class="hero__lede">
-      I’m Ilsa, a UIUC CS + Linguistics grad who builds full-stack, utilizing agentic workflows
+      I’m Ilsa, a UIUC CS + Linguistics grad who builds full-stack apps and AI agent workflows,
+      and reviews AI-generated code until it’s production-ready.
     </p>
     <div class="hero__links">
       <a href="mailto:ilsa.ahmedb@gmail.com">Email</a>
@@ -64,28 +65,11 @@
 
   <section id="work" class="log">
     <h2 class="section-heading">Log</h2>
-    <p class="section-intro">A running record of things I've made, roughly in the order I made them.</p>
+    <p class="section-intro">Selected projects, grouped by kind.</p>
+
+    <h3 class="log-group log-group--first">Full-stack</h3>
 
     <ol class="log-list">
-
-      <li class="log-entry">
-        <span class="log-entry__node" aria-hidden="true"></span>
-        <h3 class="log-entry__title">FigureDraw</h3>
-        <figure class="log-entry__shot">
-          <img src="img/figuredraw.jpg" width="1400" height="875" loading="lazy"
-               alt="FigureDraw mid-session: a timer and pose counter above a gesture sketch of a dancer, with the reference photo on the right.">
-        </figure>
-        <p class="log-entry__body">
-          A free, in-browser studio for timed figure-drawing practice. Load your own reference photos,
-          run gesture or class-style sessions, and draw on separate gesture, structure, tone and contour
-          layers with pencil, ink and charcoal brushes, then export the result as a PNG or layered ZIP.
-        </p>
-        <p class="log-entry__meta">Built with HTML, CSS, JavaScript (Canvas API)</p>
-        <p class="log-entry__links">
-          <a class="log-entry__link" href="https://iahmed20.github.io/FigureDraw/" target="_blank" rel="noopener">Try it live</a>
-          <a class="log-entry__link" href="https://github.com/iahmed20/FigureDraw" target="_blank" rel="noopener">Source</a>
-        </p>
-      </li>
 
       <li class="log-entry">
         <span class="log-entry__node" aria-hidden="true"></span>
@@ -114,14 +98,21 @@
 
       <li class="log-entry">
         <span class="log-entry__node" aria-hidden="true"></span>
-        <h3 class="log-entry__title">AutoWiki</h3>
+        <h3 class="log-entry__title">FigureDraw</h3>
+        <figure class="log-entry__shot">
+          <img src="img/figuredraw.jpg" width="1400" height="875" loading="lazy"
+               alt="FigureDraw mid-session: a timer and pose counter above a gesture sketch of a dancer, with the reference photo on the right.">
+        </figure>
         <p class="log-entry__body">
-          Generates Wikipedia-style long-form articles, adapted from Stanford's STORM method. It creates
-          expert personas, has each one interview a web-searching agent, stores what it finds in a vector
-          database, then outlines and writes each section from that research.
+          A free, in-browser studio for timed figure-drawing practice. Load your own reference photos,
+          run gesture or class-style sessions, and draw on separate gesture, structure, tone and contour
+          layers with pencil, ink and charcoal brushes, then export the result as a PNG or layered ZIP.
         </p>
-        <p class="log-entry__meta">Built with Python, LangGraph, LangChain, OpenAI API, Chroma</p>
-        <a class="log-entry__link" href="https://github.com/iahmed20/AutoWiki" target="_blank" rel="noopener">Source</a>
+        <p class="log-entry__meta">Built with HTML, CSS, JavaScript (Canvas API)</p>
+        <p class="log-entry__links">
+          <a class="log-entry__link" href="https://iahmed20.github.io/FigureDraw/" target="_blank" rel="noopener">Try it live</a>
+          <a class="log-entry__link" href="https://github.com/iahmed20/FigureDraw" target="_blank" rel="noopener">Source</a>
+        </p>
       </li>
 
       <li class="log-entry">
@@ -142,23 +133,20 @@
 
     </ol>
 
-    <h3 class="log-group">LLM &amp; NLP work in Python</h3>
+    <h3 class="log-group">AI, LLM &amp; NLP</h3>
 
     <ol class="log-list">
 
       <li class="log-entry">
         <span class="log-entry__node" aria-hidden="true"></span>
-        <h3 class="log-entry__title">Authorship Attribution</h3>
-        <figure class="log-entry__shot">
-          <img src="img/authorship-attribution.jpg" width="1400" height="787" loading="lazy"
-               alt="Title slide: Authorship Attribution with Burrows Delta and Nearest Centroid Classifier.">
-        </figure>
+        <h3 class="log-entry__title">AutoWiki</h3>
         <p class="log-entry__body">
-          Scrapes books from Project Gutenberg and
-          identifies their authors from writing style, using Burrows' Delta and a nearest-centroid classifier.
+          Generates Wikipedia-style long-form articles, adapted from Stanford's STORM method. It creates
+          expert personas, has each one interview a web-searching agent, stores what it finds in a vector
+          database, then retrieves from it to outline and write each section (retrieval-augmented generation).
         </p>
-        <p class="log-entry__meta">Built with Python, pandas, NumPy, Jupyter</p>
-        <a class="log-entry__link" href="https://github.com/iahmed20/Authorship_Attribution" target="_blank" rel="noopener">Source</a>
+        <p class="log-entry__meta">Built with Python, LangGraph, LangChain, OpenAI API, ChromaDB, Google Custom Search</p>
+        <a class="log-entry__link" href="https://github.com/iahmed20/AutoWiki" target="_blank" rel="noopener">Source</a>
       </li>
 
       <li class="log-entry">
@@ -179,11 +167,17 @@
 
       <li class="log-entry">
         <span class="log-entry__node" aria-hidden="true"></span>
-        <h3 class="log-entry__title">Sentiment Classifier</h3>
+        <h3 class="log-entry__title">Authorship Attribution</h3>
+        <figure class="log-entry__shot">
+          <img src="img/authorship-attribution.jpg" width="1400" height="787" loading="lazy"
+               alt="Title slide: Authorship Attribution with Burrows Delta and Nearest Centroid Classifier.">
+        </figure>
         <p class="log-entry__body">
-          A small sentiment classifier that rates a Movie Review as positive or negative.
+          Scrapes books from Project Gutenberg and
+          identifies their authors from writing style, using Burrows' Delta and a nearest-centroid classifier.
         </p>
-        <p class="log-entry__meta">Built in JupyterLab</p>
+        <p class="log-entry__meta">Built with Python, pandas, NumPy, Jupyter</p>
+        <a class="log-entry__link" href="https://github.com/iahmed20/Authorship_Attribution" target="_blank" rel="noopener">Source</a>
       </li>
 
     </ol>
@@ -192,7 +186,7 @@
   <section id="stack" class="stack">
     <h2 class="section-heading">Tools</h2>
     <p class="section-intro">
-      What I reach for most
+      Grouped by where I've used them in jobs and projects.
     </p>
     <div class="stack-groups">
       <div class="stack-group">
@@ -213,7 +207,7 @@
           <li>Next.js</li>
           <li>Node.js</li>
           <li>Fastify</li>
-          <li>ASP.NET</li>
+          <li>ASP.NET Core</li>
           <li>FastAPI</li>
           <li>Flask</li>
           <li>HTML/CSS</li>
@@ -237,7 +231,7 @@
           <li>LangChain</li>
           <li>LangGraph</li>
           <li>RAG</li>
-          <li>Vector embeddings</li>
+          <li>Vector databases (ChromaDB)</li>
           <li>OpenAI API</li>
         </ul>
       </div>
@@ -269,7 +263,7 @@
     <h2 class="section-heading">Experience</h2>
     <p class="section-intro">
       B.S. Computer Science + Linguistics (CS+X), University of Illinois Urbana-Champaign, May 2026 <br>
-      CompTIA Security+ (May 2026)
+      CompTIA Security+ · AWS Certified Cloud Practitioner
     </p>
     <ul class="experience-list">
       <li class="experience-entry">
@@ -279,9 +273,9 @@
         </div>
         <p class="experience-entry__dates"><time datetime="2026-06">Jun 2026</time> – Present</p>
         <ul class="experience-entry__points">
+          <li>Audited 20 files of AI-generated TypeScript for correctness and maintainability, then rewrote them as typed, tested modules, cutting ~6,000 lines and ~30% of related bug reports.</li>
           <li>Fixed 25+ production bugs in a Next.js / React 19 and Fastify + Node.js app on PostgreSQL, including a Stripe checkout error that blocked ~25% of payments.</li>
           <li>Extended the Twilio integration to send SMS appointment reminders to ~2,600 users a week.</li>
-          <li>Refactored 20 files of AI-generated TypeScript into typed, tested modules, cutting ~6,000 lines of code and reducing related bug reports by ~30%.</li>
         </ul>
       </li>
       <li class="experience-entry">
@@ -334,8 +328,8 @@
   <section id="contact" class="contact">
     <h2 class="section-heading">Get in touch</h2>
     <p class="section-intro">
-      Open to full stack dev roles, and AI/ML work or research.
-      If my work looks promising, shoot me an email or connect on LinkedIn!
+      Open to full-stack and AI engineering roles, in Chicago or remote.
+      If my work looks promising, email me or connect on LinkedIn.
     </p>
     <a class="contact__email" href="mailto:ilsa.ahmedb@gmail.com">ilsa.ahmedb@gmail.com</a>
   </section>
