@@ -4,342 +4,254 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ilsa B. Ahmed — Software Engineer</title>
-<meta name="description" content="Portfolio of Ilsa B. Ahmed, a software engineer building full-stack web apps and AI/LLM tools.">
+<meta name="description" content="Ilsa B. Ahmed builds full-stack web apps and AI agent workflows. Projects, experience and contact.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ilsa B. Ahmed — Software Engineer">
+<meta property="og:description" content="Full-stack apps and AI agent workflows. UIUC CS + Linguistics, open to roles in Chicago or remote.">
+<meta property="og:url" content="https://iahmed20.github.io/IlsaPortfolio/">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-<script>
-  // Apply a saved theme before first paint so the page doesn't flash.
-  try {
-    var savedTheme = localStorage.getItem('theme');
-    if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.dataset.theme = savedTheme;
-  } catch (e) {}
-</script>
-<link rel="stylesheet" href="style.css?v=13">
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Special+Elite&family=Archivo:wdth,wght@112,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20">
 </head>
 <body>
 
-<a class="skip-link" href="#top">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="site-nav">
-  <a href="#top" class="site-nav__name">Ilsa B. Ahmed</a>
-  <button class="theme-switch" id="themeSwitch" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
-    <svg class="theme-switch__icon theme-switch__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-    <svg class="theme-switch__icon theme-switch__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-    <span class="theme-switch__knob"></span>
-  </button>
-  <button class="site-nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
-    <span></span><span></span><span></span>
-    <span class="sr-only">Menu</span>
-  </button>
-  <nav id="navLinks" class="site-nav__links">
-    <a href="#work">Log</a>
-    <a href="art.html">Art</a>
-    <a href="#stack">Tools</a>
+<div class="scale" aria-hidden="true"><span>0</span><span>10</span><span>20</span><span>30</span><span>40</span><span>50</span><span>60</span><span>70</span><span>80</span><span>90</span><span>100</span><span>110</span><span>120</span><span>130</span><span>140</span><span>150</span><span>160</span><span>170</span><span>180</span><span>190</span><span>200</span></div>
+
+<header class="top sheet">
+  <a class="top__name" href="#main">Ilsa B. Ahmed</a>
+  <nav aria-label="Sections">
+    <a href="#projects">Projects</a>
     <a href="#experience">Experience</a>
+    <a href="#tools">Tools</a>
+    <a href="art.html">Art</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
-<main>
+<main id="main" class="sheet">
+<div class="wrap">
 
-  <section id="top" class="hero">
-    <p class="hero__status">
-      <span class="hero__dot" aria-hidden="true"></span>
-      on main, <a href="#contact">open to work</a>
-    </p>
-    <h1 class="hero__headline">Hello.</h1>
+  <section class="hero" aria-labelledby="hello">
+    <h1 class="hero__type" id="hello" data-type>Hello.</h1>
+    <!-- Each stamp is one certification or award. To add one, copy a <p class="stamp"> line. -->
+    <div class="stamps" aria-label="Certifications">
+      <p class="stamp">Security+<small>CompTIA certified</small></p>
+      <p class="stamp stamp--blue">AWS Certified<small>Cloud Practitioner</small></p>
+    </div>
     <p class="hero__lede">
       I’m Ilsa, a UIUC CS + Linguistics grad who builds full-stack apps and AI agent workflows,
       and reviews AI-generated code until it’s production-ready.
     </p>
-    <div class="hero__links">
+    <p class="hero__links">
       <a href="mailto:ilsa.ahmedb@gmail.com">Email</a>
       <a href="https://github.com/iahmed20" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/ilsa-bahmed/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="Ilsa_BAhmed_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+      <a href="Ilsa_BAhmed_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </p>
+  </section>
+
+  <section class="section" id="projects" aria-labelledby="projects-h">
+    <h2 class="dymo" id="projects-h">Projects</h2>
+    <p class="section__intro">Selected projects, grouped by kind.</p>
+
+    <h3 class="group">Full-stack</h3>
+    <div class="cards">
+
+      <article class="card card--wide">
+        <h3>Stock Bot Battle</h3>
+        <div class="shots">
+          <figure class="shot"><img src="img/stock-bot-battle-1.jpg" width="1400" height="1038" loading="lazy" alt="Stock Bot Battle: a candlestick chart beside a Python strategy editor, with a running bot's log printing z-scores and a BUY order."></figure>
+          <figure class="shot"><img src="img/stock-bot-battle-2.jpg" width="1400" height="1115" loading="lazy" alt="Stock Bot Battle competition panel: a live round with time remaining, a Join button for the next round, and a leaderboard ranking players by equity."></figure>
+        </div>
+        <p>A multiplayer stock market where players write Python trading bots and compete in timed rounds. Everyone starts with the same cash, bots trade five fictional stocks against each other and a house market maker, and a live leaderboard ranks players by equity. A matching engine executes orders transactionally over an append-only ledger, untrusted bot code runs in resource-limited Docker sandboxes, and players sign in with passwordless magic links that store only hashed, single-use tokens.</p>
+        <p class="built">Built with C#, ASP.NET Core, EF Core, PostgreSQL, React, Vite, Docker</p>
+        <p class="links">
+          <a href="https://github.com/iahmed20/StockBotBattle" target="_blank" rel="noopener">Backend source</a>
+          <a href="https://github.com/iahmed20/vite-frontend" target="_blank" rel="noopener">Frontend source</a>
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>FigureDraw</h3>
+        <div class="shots">
+          <figure class="shot"><img src="img/figuredraw.jpg" width="1400" height="875" loading="lazy" alt="FigureDraw mid-session: a timer and pose counter above a gesture sketch of a dancer, with the reference photo on the right."></figure>
+        </div>
+        <p>A free, in-browser studio for timed figure-drawing practice. Load your own reference photos, run gesture or class-style sessions, and draw on separate gesture, structure, tone and contour layers with pencil, ink and charcoal brushes, then export a PNG or layered ZIP.</p>
+        <p class="built">Built with HTML, CSS, JavaScript (Canvas API)</p>
+        <p class="links">
+          <a href="https://iahmed20.github.io/FigureDraw/" target="_blank" rel="noopener">Try it live</a>
+          <a href="https://github.com/iahmed20/FigureDraw" target="_blank" rel="noopener">Source</a>
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>SubleaseU</h3>
+        <div class="shots">
+          <figure class="shot"><img src="img/subleaseu.jpg" width="1400" height="875" loading="lazy" alt="SubleaseU listings page: rent and room filters above cards for sublease listings near campus."></figure>
+        </div>
+        <p>A team-of-three app for UIUC students to post and find subleases. Listings filter by rent, bedrooms and bathrooms, posting is limited to @illinois.edu accounts, and renters can message the person who posted. I built the Flask API, the MongoDB schema and messaging.</p>
+        <p class="built">Built with React, Flask, MongoDB, Firebase Auth</p>
+        <p class="links"><a href="https://github.com/iahmed20/SubleaseU" target="_blank" rel="noopener">Source</a></p>
+      </article>
+
+    </div>
+
+    <h3 class="group">AI, LLM &amp; NLP</h3>
+    <div class="cards">
+
+      <article class="card card--wide">
+        <h3>AutoWiki</h3>
+        <p>Generates Wikipedia-style long-form articles, adapted from Stanford’s STORM method. It creates expert personas, has each one interview a web-searching agent, stores what it finds in a vector database, then retrieves from it to outline and write each section (retrieval-augmented generation).</p>
+        <p class="built">Built with Python, LangGraph, LangChain, OpenAI API, ChromaDB, Google Custom Search</p>
+        <p class="links"><a href="https://github.com/iahmed20/AutoWiki" target="_blank" rel="noopener">Source</a></p>
+      </article>
+
+      <article class="card">
+        <h3>BERT and gendered discourse markers</h3>
+        <div class="shots">
+          <figure class="shot"><img src="img/bert-discourse-markers.jpg" width="1000" height="821" loading="lazy" alt="First page of the paper 'Gendered differences in DMs w/BERT' by Ilsa Ahmed, showing the abstract."></figure>
+        </div>
+        <p>Does BERT pick up gendered patterns in discourse markers like “like”, “uh” and “you know”? I fine-tuned BERT on the Spoken BNC 2014 corpus to predict speaker gender, compared it with out-of-the-box BERT and a logistic regression baseline, and analyzed where each one went wrong.</p>
+        <p class="built">Built with Python, Hugging Face Transformers, scikit-learn</p>
+        <p class="links"><a href="https://github.com/iahmed20/DMs-w-BERT/blob/main/DM_gender_paper.pdf" target="_blank" rel="noopener">Paper and source</a></p>
+      </article>
+
+      <article class="card">
+        <h3>Authorship Attribution</h3>
+        <div class="shots">
+          <figure class="shot"><img src="img/authorship-attribution.jpg" width="1400" height="787" loading="lazy" alt="Title slide: Authorship Attribution with Burrows Delta and Nearest Centroid Classifier."></figure>
+        </div>
+        <p>Scrapes books from Project Gutenberg and identifies their authors from writing style alone, using Burrows’ Delta and a nearest-centroid classifier.</p>
+        <p class="built">Built with Python, pandas, NumPy, Jupyter</p>
+        <p class="links"><a href="https://github.com/iahmed20/Authorship_Attribution" target="_blank" rel="noopener">Source</a></p>
+      </article>
+
     </div>
   </section>
 
-  <section id="work" class="log">
-    <h2 class="section-heading">Log</h2>
-    <p class="section-intro">Selected projects, grouped by kind.</p>
+  <section class="section" id="experience" aria-labelledby="experience-h">
+    <h2 class="dymo" id="experience-h">Experience</h2>
 
-    <h3 class="log-group log-group--first">Full-stack</h3>
+    <ol class="ledger">
 
-    <ol class="log-list">
-
-      <li class="log-entry">
-        <span class="log-entry__node" aria-hidden="true"></span>
-        <h3 class="log-entry__title">Stock Bot Battle</h3>
-        <figure class="log-entry__shot">
-          <img src="img/stock-bot-battle-1.jpg" width="1400" height="1038" loading="lazy"
-               alt="Stock Bot Battle: a candlestick chart for the MEOW ticker beside a Python strategy editor, with a running bot's log printing z-scores and a BUY order.">
-        </figure>
-        <figure class="log-entry__shot">
-          <img src="img/stock-bot-battle-2.jpg" width="1400" height="1115" loading="lazy"
-               alt="Stock Bot Battle competition panel: a live round with time remaining, a Join button for the next round, and a leaderboard ranking players by equity.">
-        </figure>
-        <p class="log-entry__body">
-          A multiplayer stock market where players write Python trading bots and compete in timed rounds.
-          Everyone starts with the same cash, bots trade five cat-themed stocks against each other and a house
-          market maker, and a live leaderboard ranks players by equity. A matching engine executes orders
-          transactionally over an append-only ledger, untrusted bot code runs in resource-limited Docker
-          sandboxes, and players sign in with passwordless magic links that store only hashed, single-use tokens.
-        </p>
-        <p class="log-entry__meta">Built with C#, ASP.NET Core, EF Core, PostgreSQL, React, Vite, Docker</p>
-        <p class="log-entry__links">
-          <a class="log-entry__link" href="https://github.com/iahmed20/StockBotBattle" target="_blank" rel="noopener">Backend source</a>
-          <a class="log-entry__link" href="https://github.com/iahmed20/vite-frontend" target="_blank" rel="noopener">Frontend source</a>
-        </p>
+      <li class="entry">
+        <p class="entry__when" data-from="2026-06"><b>Jun 2026 – present</b><span class="dur"></span></p>
+        <div>
+          <h3>Software Engineer Intern</h3>
+          <p class="entry__org">Lawly, legal-services startup</p>
+          <ul>
+            <li>Audited 20 files of AI-generated TypeScript, then rewrote them as typed, tested modules, cutting <mark>~6,000 lines</mark> and <mark>~30% of related bug reports</mark>.</li>
+            <li>Fixed <mark>25+ production bugs</mark> in a Next.js / React 19 and Fastify + Node.js app on PostgreSQL, including a Stripe checkout error that blocked <mark>~25% of payments</mark>.</li>
+            <li>Extended the Twilio integration to send SMS appointment reminders to <mark>~2,600 users a week</mark>.</li>
+          </ul>
+        </div>
       </li>
 
-      <li class="log-entry">
-        <span class="log-entry__node" aria-hidden="true"></span>
-        <h3 class="log-entry__title">FigureDraw</h3>
-        <figure class="log-entry__shot">
-          <img src="img/figuredraw.jpg" width="1400" height="875" loading="lazy"
-               alt="FigureDraw mid-session: a timer and pose counter above a gesture sketch of a dancer, with the reference photo on the right.">
-        </figure>
-        <p class="log-entry__body">
-          A free, in-browser studio for timed figure-drawing practice. Load your own reference photos,
-          run gesture or class-style sessions, and draw on separate gesture, structure, tone and contour
-          layers with pencil, ink and charcoal brushes, then export the result as a PNG or layered ZIP.
-        </p>
-        <p class="log-entry__meta">Built with HTML, CSS, JavaScript (Canvas API)</p>
-        <p class="log-entry__links">
-          <a class="log-entry__link" href="https://iahmed20.github.io/FigureDraw/" target="_blank" rel="noopener">Try it live</a>
-          <a class="log-entry__link" href="https://github.com/iahmed20/FigureDraw" target="_blank" rel="noopener">Source</a>
-        </p>
+      <li class="entry">
+        <p class="entry__when" data-from="2025-06"><b>Jun 2025 – present</b><span class="dur"></span></p>
+        <div>
+          <h3>Independent software projects</h3>
+          <p class="entry__summary">Products I design, ship and keep maintaining on my own time, each with its own repo and docs.</p>
+          <div class="sub">
+            <h4>Stock Bot Battle <span>Jul 2026 – present</span></h4>
+            <ul>
+              <li>Built a trading-competition platform with a matching engine, an append-only ledger and Docker-sandboxed Python bots, covered by unit and integration tests.</li>
+            </ul>
+          </div>
+          <div class="sub">
+            <h4>AutoWiki <span>Jun 2025 – present</span></h4>
+            <ul>
+              <li>Rebuilt a research notebook into a modular agent pipeline (LangGraph, ChromaDB) with a no-retrieval baseline and ROUGE/BLEU evaluation.</li>
+            </ul>
+          </div>
+          <div class="sub">
+            <h4>FigureDraw <span>Sep 2026 – present</span></h4>
+            <ul>
+              <li>Shipped a free drawing-practice studio that runs entirely in the browser, with layered brushes and PNG/ZIP export.</li>
+            </ul>
+          </div>
+        </div>
       </li>
 
-      <li class="log-entry">
-        <span class="log-entry__node" aria-hidden="true"></span>
-        <h3 class="log-entry__title">SubleaseU</h3>
-        <figure class="log-entry__shot">
-          <img src="img/subleaseu.jpg" width="1400" height="875" loading="lazy"
-               alt="SubleaseU listings page: rent and room filters above cards for sublease listings near campus.">
-        </figure>
-        <p class="log-entry__body">
-          An app for UIUC students to post and find subleases. Listings can be filtered by rent,
-          bedrooms and bathrooms, posting is limited to @illinois.edu accounts, and renters can message
-          the person who posted a listing.
-        </p>
-        <p class="log-entry__meta">Built with React, Flask, MongoDB, Firebase Auth</p>
-        <a class="log-entry__link" href="https://github.com/iahmed20/SubleaseU" target="_blank" rel="noopener">Source</a>
+      <li class="entry">
+        <p class="entry__when" data-from="2023-01" data-to="2026-02"><b>Jan 2023 – Feb 2026</b><span class="dur"></span></p>
+        <div>
+          <h3>University of Illinois Urbana-Champaign</h3>
+          <p class="entry__org">B.S. Computer Science + Linguistics (CS+X), May 2026</p>
+          <div class="sub">
+            <h4>Software Engineer, Telemetry Team, Illini Solar Car <span>Aug – Dec 2025</span></h4>
+            <ul>
+              <li>Built a Python asyncio pipeline ingesting <mark>50,000+ CAN bus readings per minute</mark> into QuestDB; indexing and partitioning cut dashboard queries from <mark>~65 s to ~0.2 s</mark>.</li>
+              <li>Designed the FastAPI layer and React dashboard <mark>37 team members</mark> used to monitor the car live during races.</li>
+              <li>Set up Docker and GitHub Actions CI/CD so every pull request runs tests, linting and image builds.</li>
+            </ul>
+          </div>
+          <div class="sub">
+            <h4>Design Team, HackIllinois 2026 <span>Aug 2025 – Feb 2026</span></h4>
+            <ul>
+              <li>Designed the illustrations and UI for the <a href="https://2026.hackillinois.org/" target="_blank" rel="noopener">2026 event website</a> in Figma and Illustrator.</li>
+              <li>Made the sponsor track intros (Stripe, John Deere, Modal, Caterpillar), the event-day leaderboard display and campaign signage. See them on the <a href="art.html">Art</a> page.</li>
+            </ul>
+          </div>
+          <div class="sub">
+            <h4>Undergraduate Researcher, Forward Data Lab <span>Jan – Apr 2023</span></h4>
+            <ul>
+              <li>Built document-ranking pipelines with TF-IDF and vector similarity, improving precision and F1 by <mark>50% over baseline</mark>, served through Flask APIs on PostgreSQL and MongoDB.</li>
+            </ul>
+          </div>
+        </div>
+      </li>
+
+      <li class="entry">
+        <p class="entry__when" data-from="2025-05" data-to="2025-08"><b>May – Aug 2025</b><span class="dur"></span></p>
+        <div>
+          <h3>Software Engineer Intern</h3>
+          <p class="entry__org">Treevah, pre-seed productivity startup</p>
+          <ul>
+            <li>Co-built the core 3-panel file manager in React and Node.js, released to <mark>172 beta users</mark> and featured in the company’s investor demo.</li>
+            <li>Integrated the Microsoft Graph API to sync nested OneDrive folders, and added Microsoft sign-in with MSAL (OAuth 2.0) on Azure.</li>
+          </ul>
+        </div>
       </li>
 
     </ol>
 
-    <h3 class="log-group">AI, LLM &amp; NLP</h3>
-
-    <ol class="log-list">
-
-      <li class="log-entry">
-        <span class="log-entry__node" aria-hidden="true"></span>
-        <h3 class="log-entry__title">AutoWiki</h3>
-        <p class="log-entry__body">
-          Generates Wikipedia-style long-form articles, adapted from Stanford's STORM method. It creates
-          expert personas, has each one interview a web-searching agent, stores what it finds in a vector
-          database, then retrieves from it to outline and write each section (retrieval-augmented generation).
-        </p>
-        <p class="log-entry__meta">Built with Python, LangGraph, LangChain, OpenAI API, ChromaDB, Google Custom Search</p>
-        <a class="log-entry__link" href="https://github.com/iahmed20/AutoWiki" target="_blank" rel="noopener">Source</a>
-      </li>
-
-      <li class="log-entry">
-        <span class="log-entry__node" aria-hidden="true"></span>
-        <h3 class="log-entry__title">BERT: Gendered Discourse Marker Usage</h3>
-        <figure class="log-entry__shot log-entry__shot--paper">
-          <img src="img/bert-discourse-markers.jpg" width="1000" height="821" loading="lazy"
-               alt="First page of the paper 'Gendered differences in DMs w/BERT' by Ilsa Ahmed, showing the abstract.">
-        </figure>
-        <p class="log-entry__body">
-          A study of whether BERT picks up gendered patterns in discourse markers like "like", "uh" and
-          "you know". I fine-tuned BERT on the Spoken BNC 2014 corpus to predict speaker gender, then compared
-          it with out-of-the-box BERT and a logistic regression baseline and analyzed where each one went wrong.
-        </p>
-        <p class="log-entry__meta">Built with Python, BERT (Hugging Face Transformers), scikit-learn</p>
-        <a class="log-entry__link" href="https://github.com/iahmed20/DMs-w-BERT/blob/main/DM_gender_paper.pdf" target="_blank" rel="noopener">Source &amp; paper</a>
-      </li>
-
-      <li class="log-entry">
-        <span class="log-entry__node" aria-hidden="true"></span>
-        <h3 class="log-entry__title">Authorship Attribution</h3>
-        <figure class="log-entry__shot">
-          <img src="img/authorship-attribution.jpg" width="1400" height="787" loading="lazy"
-               alt="Title slide: Authorship Attribution with Burrows Delta and Nearest Centroid Classifier.">
-        </figure>
-        <p class="log-entry__body">
-          Scrapes books from Project Gutenberg and
-          identifies their authors from writing style, using Burrows' Delta and a nearest-centroid classifier.
-        </p>
-        <p class="log-entry__meta">Built with Python, pandas, NumPy, Jupyter</p>
-        <a class="log-entry__link" href="https://github.com/iahmed20/Authorship_Attribution" target="_blank" rel="noopener">Source</a>
-      </li>
-
-    </ol>
   </section>
 
-  <section id="stack" class="stack">
-    <h2 class="section-heading">Tools</h2>
-    <p class="section-intro">
-      Grouped by where I've used them in jobs and projects.
-    </p>
-    <div class="stack-groups">
-      <div class="stack-group">
-        <h3 class="stack-group__label">Languages</h3>
-        <ul class="stack-list">
-          <li>Python</li>
-          <li>TypeScript</li>
-          <li>JavaScript</li>
-          <li>C#</li>
-          <li>Java</li>
-          <li>SQL</li>
-        </ul>
-      </div>
-      <div class="stack-group">
-        <h3 class="stack-group__label">Web</h3>
-        <ul class="stack-list">
-          <li>React</li>
-          <li>Next.js</li>
-          <li>Node.js</li>
-          <li>Fastify</li>
-          <li>ASP.NET Core</li>
-          <li>FastAPI</li>
-          <li>Flask</li>
-          <li>HTML/CSS</li>
-        </ul>
-      </div>
-      <div class="stack-group">
-        <h3 class="stack-group__label">Data &amp; ML</h3>
-        <ul class="stack-list">
-          <li>PostgreSQL</li>
-          <li>MongoDB</li>
-          <li>QuestDB</li>
-          <li>pandas</li>
-          <li>NumPy</li>
-          <li>scikit-learn</li>
-          <li>PyTorch</li>
-        </ul>
-      </div>
-      <div class="stack-group">
-        <h3 class="stack-group__label">AI &amp; LLMs</h3>
-        <ul class="stack-list">
-          <li>LangChain</li>
-          <li>LangGraph</li>
-          <li>RAG</li>
-          <li>Vector databases (ChromaDB)</li>
-          <li>OpenAI API</li>
-        </ul>
-      </div>
-      <div class="stack-group">
-        <h3 class="stack-group__label">Cloud &amp; APIs</h3>
-        <ul class="stack-list">
-          <li>AWS</li>
-          <li>Azure</li>
-          <li>Stripe</li>
-          <li>Twilio</li>
-          <li>Microsoft Graph</li>
-        </ul>
-      </div>
-      <div class="stack-group">
-        <h3 class="stack-group__label">Infra &amp; tools</h3>
-        <ul class="stack-list">
-          <li>Git</li>
-          <li>Docker</li>
-          <li>GitHub Actions</li>
-          <li>Linux</li>
-          <li>Vercel</li>
-          <li>Figma</li>
-        </ul>
-      </div>
+  <section class="section" id="tools" aria-labelledby="tools-h">
+    <h2 class="dymo" id="tools-h">Tools</h2>
+    <p class="section__intro">What I’ve used in jobs and projects.</p>
+    <dl class="inventory">
+      <div><dt>Languages</dt><dd>Python, TypeScript, JavaScript, C#, Java, SQL</dd></div>
+      <div><dt>Web</dt><dd>React, Next.js, Node.js, Fastify, ASP.NET Core, FastAPI, Flask, HTML/CSS</dd></div>
+      <div><dt>Data &amp; ML</dt><dd>PostgreSQL, MongoDB, QuestDB, pandas, NumPy, scikit-learn, PyTorch</dd></div>
+      <div><dt>AI &amp; LLMs</dt><dd>LangChain, LangGraph, RAG, ChromaDB, OpenAI API</dd></div>
+      <div><dt>Cloud &amp; APIs</dt><dd>AWS, Azure, Stripe, Twilio, Microsoft Graph</dd></div>
+      <div><dt>Infra &amp; tools</dt><dd>Git, Docker, GitHub Actions, Linux, Vercel, Figma</dd></div>
+    </dl>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-h">
+    <h2 class="dymo" id="contact-h">Contact</h2>
+    <div class="signoff">
+      <p>I’m looking for full-stack and AI engineering roles, in Chicago or remote. If my work looks like a fit, write to me:</p>
+      <a class="email" href="mailto:ilsa.ahmedb@gmail.com">ilsa.ahmedb@gmail.com</a>
+      <p>or connect on <a href="https://www.linkedin.com/in/ilsa-bahmed/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+      <p class="sig">Sincerely,<br>Ilsa</p>
     </div>
   </section>
 
-  <section id="experience" class="experience">
-    <h2 class="section-heading">Experience</h2>
-    <p class="section-intro">
-      B.S. Computer Science + Linguistics (CS+X), University of Illinois Urbana-Champaign, May 2026 <br>
-      CompTIA Security+ · AWS Certified Cloud Practitioner
-    </p>
-    <ul class="experience-list">
-      <li class="experience-entry">
-        <div class="experience-entry__role">
-          <h3>Software Engineer Intern</h3>
-          <p>Lawly</p>
-        </div>
-        <p class="experience-entry__dates"><time datetime="2026-06">Jun 2026</time> – Present</p>
-        <ul class="experience-entry__points">
-          <li>Audited 20 files of AI-generated TypeScript for correctness and maintainability, then rewrote them as typed, tested modules, cutting ~6,000 lines and ~30% of related bug reports.</li>
-          <li>Fixed 25+ production bugs in a Next.js / React 19 and Fastify + Node.js app on PostgreSQL, including a Stripe checkout error that blocked ~25% of payments.</li>
-          <li>Extended the Twilio integration to send SMS appointment reminders to ~2,600 users a week.</li>
-        </ul>
-      </li>
-      <li class="experience-entry">
-        <div class="experience-entry__role">
-          <h3>Software Engineer, Telemetry Team</h3>
-          <p>Illini Solar Car</p>
-        </div>
-        <p class="experience-entry__dates"><time datetime="2025-08">Aug 2025</time> – <time datetime="2025-12">Dec 2025</time></p>
-        <ul class="experience-entry__points">
-          <li>Built a Python asyncio pipeline ingesting 50,000+ CAN bus sensor readings per minute into QuestDB, and added indexing and partitioning that cut dashboard query time from ~65 s to ~0.2 s.</li>
-          <li>Designed the FastAPI REST layer and React dashboard that 37 team members used to monitor the car live during races and test drives.</li>
-          <li>Set up Docker and GitHub Actions CI/CD so every pull request automatically runs tests, linting, and image builds.</li>
-        </ul>
-      </li>
-      <li class="experience-entry">
-        <div class="experience-entry__role">
-          <h3>Design Team Member</h3>
-          <p>HackIllinois 2026</p>
-        </div>
-        <p class="experience-entry__dates"><time datetime="2025-08">Aug 2025</time> – <time datetime="2026-02">Feb 2026</time></p>
-        <ul class="experience-entry__points">
-          <li>Designed the illustrations and UI for the <a href="https://2026.hackillinois.org/" target="_blank" rel="noopener">2026 event website</a> in Figma and Illustrator.</li>
-          <li>Created the sponsor track intros (Stripe, John Deere, Modal, Caterpillar), the event-day leaderboard display, and campus signage, flyers, and social posts for the HackAstra campaign. See them on the <a href="art.html">Art</a> page.</li>
-        </ul>
-      </li>
-      <li class="experience-entry">
-        <div class="experience-entry__role">
-          <h3>Software Engineer Intern</h3>
-          <p>Treevah</p>
-        </div>
-        <p class="experience-entry__dates"><time datetime="2025-05">May 2025</time> – <time datetime="2025-08">Aug 2025</time></p>
-        <ul class="experience-entry__points">
-          <li>Co-built the core 3-panel file manager in React and Node.js, released to 172 beta users and featured in the company's investor demo.</li>
-          <li>Integrated the Microsoft Graph API to sync nested OneDrive folders, and added Microsoft sign-in with MSAL (OAuth 2.0) on Azure.</li>
-        </ul>
-      </li>
-      <li class="experience-entry">
-        <div class="experience-entry__role">
-          <h3>Undergraduate Researcher</h3>
-          <p>Forward Data Lab, UIUC</p>
-        </div>
-        <p class="experience-entry__dates"><time datetime="2023-01">Jan 2023</time> – <time datetime="2023-04">Apr 2023</time></p>
-        <ul class="experience-entry__points">
-          <li>Built document-ranking pipelines with TF-IDF and vector similarity, improving precision and F1 by 50% over the baseline, and served results through Flask REST APIs backed by PostgreSQL and MongoDB.</li>
-        </ul>
-      </li>
-    </ul>
-  </section>
-
-  <section id="contact" class="contact">
-    <h2 class="section-heading">Get in touch</h2>
-    <p class="section-intro">
-      Open to full-stack and AI engineering roles, in Chicago or remote.
-      If my work looks promising, email me or connect on LinkedIn.
-    </p>
-    <a class="contact__email" href="mailto:ilsa.ahmedb@gmail.com">ilsa.ahmedb@gmail.com</a>
-  </section>
-
+</div>
 </main>
 
-<footer class="site-footer">
-  <p> Ilsa B. Ahmed <span id="year"></span></p>
+<footer class="foot sheet">
+  <p>Typed in plain HTML and CSS, hosted on GitHub Pages. <span id="year"></span></p>
 </footer>
 
-<script src="script.js?v=12"></script>
+<script src="script.js?v=20"></script>
 </body>
 </html>
